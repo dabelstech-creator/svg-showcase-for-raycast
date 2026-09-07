@@ -1,0 +1,18 @@
+export type CatalogGlyph =
+  | "intro"
+  | "type"
+  | "color"
+  | "colorMotion"
+  | "watch"
+  | "graphs"
+  | "hero"
+  | "anatomy"
+  | "stroke"
+  | "keys"
+  | "parallax"
+  | "trippy"
+  | "space"
+  | "form"
+  | "image"
+  | "limits"
+  | "grid";

@@ -1,0 +1,216 @@
+{
+  "howTitle": "What you can draw in Raycast",
+  "howLead": [
+    "Raycast 2 makes SVG images much easier to show than older versions. You write an SVG as text in TypeScript, encode it, and put it in a markdown image. Raycast draws that image in the Detail view.",
+    "Detail is still markdown only. No HTML. No page CSS. No HTML inside the SVG.",
+    "Older Raycast was pickier about these pictures. In version 2 they usually just work, including SVG animation tags such as animate and animateTransform.",
+    "This catalog is a map of what that buys you. Each later page says what you should see, and what it means if that picture is missing or still."
+  ],
+  "teach": [
+    { "title": "Letters", "body": "Text you can style: weight, color, spacing, letter tiles, and text on a curve" },
+    { "title": "Colors", "body": "Color chips, a red scale, and text chosen so it stays readable" },
+    { "title": "Color Motion", "body": "Circles that change fill, plus a color field that redraws every second" },
+    { "title": "Fake Form", "body": "Drawn controls. Real input lives outside the picture" },
+    { "title": "Watch", "body": "A clock from the current time. Hands are just lines at angles" },
+    { "title": "Graphs", "body": "Lines, rings, and grids of squares" },
+    { "title": "Raycast Home", "body": "The red diagonal stripes from the site, plus a fake command bar" },
+    { "title": "Parallax 1 / 2", "body": "Layers that scroll at different speeds. Full scene, then three labeled strips" },
+    { "title": "How Things Move", "body": "One object: slide, spin, bounce" },
+    { "title": "Strokes", "body": "A line that draws itself, plus line ends and dashes" },
+    { "title": "Keycaps", "body": "Raycast-style keys, one of them pressing" },
+    { "title": "Trippy", "body": "Spinning rings if SVG animation is running" },
+    { "title": "Fake 3D", "body": "3D points drawn as flat shapes. Not WebGL" },
+    { "title": "Image Lab", "body": "Load a photo, then crop and spin it inside the SVG" },
+    { "title": "Icon Grid", "body": "The same pictures also work as list and grid icons" },
+    { "title": "Limits", "body": "Green and red tests for what Raycast can actually draw" }
+  ],
+  "items": [
+    {
+      "id": "how",
+      "section": "Catalog",
+      "title": "How SVG Works Here",
+      "subtitle": "The image link trick, and a map of every section",
+      "glyph": "intro",
+      "actionTitle": "Open Intro",
+      "see": "Two preview strips: colored letter tiles A-H, then named color chips with a letter on each."
+    },
+    {
+      "id": "letters",
+      "section": "Type and color",
+      "title": "Letters",
+      "subtitle": "Sample text, letter tiles, alphabet, text on a curve",
+      "glyph": "type",
+      "actionTitle": "Open Letters",
+      "see": "Bold looks heavier than regular. Italic leans. Letters can be spaced out and colored. Avatars A-H, a full alphabet, and text on a curve."
+    },
+    {
+      "id": "colors",
+      "section": "Type and color",
+      "title": "Colors",
+      "subtitle": "Named chips, a red scale, and contrast samples",
+      "glyph": "color",
+      "actionTitle": "Open Colors",
+      "see": "Letter-on-chip colors, a pale-to-deep red scale labeled 0-4, and contrast bands with readable text."
+    },
+    {
+      "id": "color-motion",
+      "section": "Type and color",
+      "title": "Color Motion",
+      "subtitle": "Circles that change color, plus a shifting field",
+      "glyph": "colorMotion",
+      "actionTitle": "Open Color Motion",
+      "tag": "live",
+      "tagColor": "#9b59b6",
+      "see": "Circles cycling out of sync (SVG animation) and a rippling color field (redraw every second)."
+    },
+    {
+      "id": "watch",
+      "section": "Time and data",
+      "title": "Watch",
+      "subtitle": "Analog face, hands from the real clock",
+      "glyph": "watch",
+      "actionTitle": "Open Watch",
+      "tag": "1s",
+      "tagColor": "#f5c542",
+      "see": "A live analog clock matching the time on your machine."
+    },
+    {
+      "id": "graphs",
+      "section": "Time and data",
+      "title": "Graphs",
+      "subtitle": "Sparkline, rings, equalizer, heatmap, bar, donut",
+      "glyph": "graphs",
+      "actionTitle": "Open Graphs",
+      "tag": "live",
+      "tagColor": "#3ecf8e",
+      "see": "Rings, sparkline, and equalizer updating every second. Heatmap, bars, and donut stay still unless you reload."
+    },
+    {
+      "id": "hero",
+      "section": "Motion",
+      "title": "Raycast Home",
+      "subtitle": "Red diagonal stripes and a fake command bar",
+      "glyph": "hero",
+      "actionTitle": "Open Raycast Home",
+      "tag": "brand",
+      "tagColor": "#ff5757",
+      "see": "Three diagonal ribbons fading from coral to maroon, slowly drifting, plus a dark command bar."
+    },
+    {
+      "id": "move",
+      "section": "Motion",
+      "title": "How Things Move",
+      "subtitle": "Slide, spin, bounce. The basic SVG animation tags",
+      "glyph": "anatomy",
+      "actionTitle": "Open How Things Move",
+      "tag": "anim",
+      "tagColor": "#f5c542",
+      "see": "A slides. The disc spins. B bounces."
+    },
+    {
+      "id": "strokes",
+      "section": "Motion",
+      "title": "Strokes",
+      "subtitle": "A line that draws itself. Caps and dashes",
+      "glyph": "stroke",
+      "actionTitle": "Open Strokes",
+      "tag": "anim",
+      "tagColor": "#ff6363",
+      "see": "A red signature drawing itself, then three different line ends."
+    },
+    {
+      "id": "keys",
+      "section": "Motion",
+      "title": "Keycaps",
+      "subtitle": "Command-K style keys, one of them pressing",
+      "glyph": "keys",
+      "actionTitle": "Open Keycaps",
+      "tag": "brand",
+      "tagColor": "#8a8a8a",
+      "see": "Command, K, esc, and return. K presses."
+    },
+    {
+      "id": "p1",
+      "section": "Motion",
+      "title": "Parallax 1",
+      "subtitle": "Full scene: stars, ridges, photo",
+      "glyph": "parallax",
+      "actionTitle": "Open Parallax 1",
+      "tag": "anim",
+      "tagColor": "#5b8def",
+      "see": "Stars, moon, photo, ridges, and trees moving at different speeds."
+    },
+    {
+      "id": "p2",
+      "section": "Motion",
+      "title": "Parallax 2",
+      "subtitle": "Three strips: 20s, 10s, and 5s",
+      "glyph": "parallax",
+      "actionTitle": "Open Parallax 2",
+      "tag": "basic",
+      "tagColor": "#3ecf8e",
+      "see": "FAR, MID, and NEAR strips. Near is the fastest."
+    },
+    {
+      "id": "trippy",
+      "section": "Motion",
+      "title": "Trippy",
+      "subtitle": "Spinning rings and dashes. One image, no timer",
+      "glyph": "trippy",
+      "actionTitle": "Open Trippy",
+      "tag": "anim",
+      "tagColor": "#ff6363",
+      "see": "Spinning dashed rings and a rotating square."
+    },
+    {
+      "id": "space",
+      "section": "Motion",
+      "title": "Fake 3D",
+      "subtitle": "A cube, an isometric city, and an orbit",
+      "glyph": "space",
+      "actionTitle": "Open Fake 3D",
+      "tag": "3D",
+      "tagColor": "#5b8def",
+      "see": "A tumbling cube, a bobbing city, and dots orbiting in depth. Math drawn as flat shapes, not WebGL."
+    },
+    {
+      "id": "form",
+      "section": "Controls",
+      "title": "Fake Form",
+      "subtitle": "Painted controls. The picture is not clickable",
+      "glyph": "form",
+      "actionTitle": "Open Fake Form",
+      "tag": "no clicks",
+      "tagColor": "#ff6363",
+      "see": "A name field, three radio plans, Remember me, a volume slider, and a red Submit. One control has a focus ring.",
+      "webExtra": "The HTML controls below are the real ones. In Raycast those are Actions and Form."
+    },
+    {
+      "id": "image",
+      "section": "Images and limits",
+      "title": "Image Lab",
+      "subtitle": "One photo: raw preview, then crop and spin in SVG",
+      "glyph": "image",
+      "actionTitle": "Open Image Lab",
+      "see": "Top: the photo. Bottom: faded on the left, cropped to a circle and spinning on the right."
+    },
+    {
+      "id": "limits",
+      "section": "Images and limits",
+      "title": "What Raycast Can Draw",
+      "subtitle": "Green and red tests, including animation and photos in SVG",
+      "glyph": "limits",
+      "actionTitle": "Open Limits Lab",
+      "see": "A mix of green and red tests. In the browser most should pass. Compare that with Raycast."
+    },
+    {
+      "id": "grid",
+      "section": "Images and limits",
+      "title": "Icon Grid",
+      "subtitle": "12 generated tiles that stay still",
+      "glyph": "grid",
+      "actionTitle": "Open Grid",
+      "see": "12 still tiles. They do not pulse."
+    }
+  ]
+}

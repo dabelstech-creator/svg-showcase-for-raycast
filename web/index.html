@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SVG Showcase for Raycast</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true">
+      <span class="ribbon r1"></span>
+      <span class="ribbon r2"></span>
+      <span class="ribbon r3"></span>
+    </div>
+    <div class="window">
+      <label class="search">
+        <svg class="search-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+          <circle cx="6.5" cy="6.5" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6" />
+          <path d="M10 10 L14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+        <input id="q" type="search" placeholder="Search for apps and commands…" autocomplete="off" />
+        <kbd>⌘ K</kbd>
+      </label>
+      <div class="split">
+        <aside id="menu"></aside>
+        <main id="root"></main>
+      </div>
+      <footer class="bar">
+        <span class="bar-brand">SVG Showcase for Raycast</span>
+        <span class="bar-hint"><kbd>↑↓</kbd> move <kbd>↵</kbd> open <kbd>esc</kbd> clear</span>
+      </footer>
+    </div>
+    <script type="module" src="catalog.js"></script>
+  </body>
+</html>
